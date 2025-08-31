@@ -1,0 +1,31 @@
+/*nav css */
+
+    .weblogo {
+      width: 65px;
+    }
+    /* menu css starts here */
+   
+    .navbar{
+      background: #00000082 !important;
+    }
+    .navbar-nav li{
+      padding: 0 10px;
+
+    }
+    .navbar-nav li a{
+      color: aliceblue;
+    }
+    .press-banner{
+        background: url(	https://pn-paul.netlify.app/image/CONTACT-US.jpg);
+        width: 100%;
+        height: 630px;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat
+    }
+    .form1{
+        padding: 10px 10px 10px 10px;
+        display: flex;
+        border: 5px solid black;
+        box-shadow: 5px 5px;
+    }
